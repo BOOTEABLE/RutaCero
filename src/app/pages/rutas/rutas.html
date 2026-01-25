@@ -1,0 +1,135 @@
+<div class="min-h-screen bg-white dark:bg-zinc-900 text-slate-900 dark:text-slate-100 font-sans pb-32">
+    
+    <header class="sticky top-0 bg-white/95 dark:bg-zinc-900/95 backdrop-blur-md z-40 border-b border-slate-100 dark:border-zinc-800 px-6 pt-8 pb-4">
+        
+        <div class="text-center relative mb-4">
+            <h1 class="text-[#6B8E4E] font-semibold text-lg uppercase tracking-wide">Rutas</h1>
+            <div class="w-12 h-1 bg-[#6B8E4E] mx-auto mt-1 rounded-full opacity-30"></div>
+        </div>
+
+        <div class="max-w-5xl mx-auto w-full">
+            
+            <div class="relative flex items-center bg-slate-100 dark:bg-zinc-800 rounded-xl px-4 py-3 shadow-sm group focus-within:ring-2 focus-within:ring-[#6B8E4E]/20 transition-all">
+                <span class="material-icons-outlined text-slate-400 mr-2">search</span>
+                <input class="bg-transparent border-none p-0 focus:ring-0 text-slate-800 dark:text-slate-100 flex-1 font-medium outline-none w-full" type="text" value="San Francisco"/>
+                <span class="material-icons-outlined text-slate-400 ml-2 cursor-pointer hover:text-slate-600">edit</span>
+            </div>
+
+            <div class="flex space-x-3 mt-4 overflow-x-auto hide-scrollbar pb-1">
+                <button class="flex items-center space-x-1 px-4 py-2 bg-white dark:bg-zinc-800 border border-slate-200 dark:border-zinc-700 rounded-lg text-sm whitespace-nowrap hover:bg-slate-50 transition-colors">
+                    <span>Tiempo</span>
+                    <span class="material-icons-outlined text-[16px]">expand_more</span>
+                </button>
+                <button class="flex items-center space-x-1 px-4 py-2 bg-white dark:bg-zinc-800 border border-slate-200 dark:border-zinc-700 rounded-lg text-sm whitespace-nowrap hover:bg-slate-50 transition-colors">
+                    <span>Precio</span>
+                    <span class="material-icons-outlined text-[16px]">expand_more</span>
+                </button>
+                <button class="flex items-center space-x-1 px-4 py-2 bg-white dark:bg-zinc-800 border border-slate-200 dark:border-zinc-700 rounded-lg text-sm whitespace-nowrap hover:bg-slate-50 transition-colors">
+                    <span>Tipo de Ruta</span>
+                    <span class="material-icons-outlined text-[16px]">expand_more</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto w-full px-6 mt-6 space-y-8">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+            <div class="space-y-4 order-2 md:order-1">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-800 dark:text-white">Ruta Rápida San Francisco</h2>
+                    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500 dark:text-slate-400 mt-2">
+                        <div class="flex items-center bg-yellow-50 dark:bg-yellow-900/20 px-2 py-0.5 rounded text-yellow-700 dark:text-yellow-500">
+                            <span class="material-icons-outlined text-[16px] mr-1">star</span>
+                            <span class="font-semibold">4,2</span>
+                            <span class="ml-1 text-xs opacity-80">(50 reseñas)</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="material-icons-outlined text-[18px] mr-1 text-[#6B8E4E]">attach_money</span>
+                            <span>Precio: <strong class="text-slate-700 dark:text-slate-300">10$</strong></span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="material-icons-outlined text-[18px] mr-1 text-[#6B8E4E]">schedule</span>
+                            <span>Tiempo: <strong class="text-slate-700 dark:text-slate-300">4hrs</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-3 pl-2 border-l-2 border-slate-100 dark:border-zinc-800">
+                    <div class="text-sm">
+                        <span class="text-[#6B8E4E] font-bold block mb-0.5">09:00 AM</span>
+                        <span class="text-slate-700 dark:text-slate-300">Desayuno en Café del Fraile ($5)</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="text-[#6B8E4E] font-bold block mb-0.5">10:30 AM</span>
+                        <span class="text-slate-700 dark:text-slate-300">Visita al Museo Fray Pedro Gocial ($3)</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="text-[#6B8E4E] font-bold block mb-0.5">12:00 PM</span>
+                        <span class="text-slate-700 dark:text-slate-300">Caminata por la Plaza (Gratis)</span>
+                    </div>
+                </div>
+
+                <button class="w-full md:w-auto bg-[#6B8E4E] hover:bg-[#5a7a40] text-white px-6 py-3 rounded-xl text-sm font-bold shadow-md flex items-center justify-center space-x-2 transition-colors">
+                    <span>Seleccionar esta ruta</span>
+                    <span class="material-icons-outlined text-sm">arrow_forward</span>
+                </button>
+            </div>
+
+            <div class="relative rounded-2xl overflow-hidden shadow-md aspect-video order-1 md:order-2 group">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                <div class="absolute bottom-4 right-4 hidden md:block">
+                     <button class="bg-white/90 backdrop-blur text-[#6B8E4E] px-4 py-2 rounded-lg text-xs font-bold shadow hover:bg-white transition-colors">
+                        Ver mapa
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <hr class="border-slate-100 dark:border-zinc-800"/>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+            <div class="space-y-4 order-2 md:order-1">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-800 dark:text-white">Ruta Larga San Francisco</h2>
+                    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500 dark:text-slate-400 mt-2">
+                         <div class="flex items-center bg-yellow-50 dark:bg-yellow-900/20 px-2 py-0.5 rounded text-yellow-700 dark:text-yellow-500">
+                            <span class="material-icons-outlined text-[16px] mr-1">star</span>
+                            <span class="font-semibold">4,5</span>
+                            <span class="ml-1 text-xs opacity-80">(120 reseñas)</span>
+                        </div>
+                         <div class="flex items-center">
+                            <span class="material-icons-outlined text-[18px] mr-1 text-[#6B8E4E]">attach_money</span>
+                            <span>Precio: <strong class="text-slate-700 dark:text-slate-300">18$</strong></span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="material-icons-outlined text-[18px] mr-1 text-[#6B8E4E]">schedule</span>
+                            <span>Tiempo: <strong class="text-slate-700 dark:text-slate-300">6hrs</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                 <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Incluye todo lo de la ruta rápida más una visita guiada a las catacumbas y cena en el restaurante panorámico.
+                </p>
+
+                <button class="w-full md:w-auto bg-white border-2 border-[#6B8E4E] text-[#6B8E4E] hover:bg-[#6B8E4E] hover:text-white px-6 py-3 rounded-xl text-sm font-bold shadow-sm flex items-center justify-center space-x-2 transition-colors">
+                    <span>Ver detalles completos</span>
+                </button>
+            </div>
+
+            <div class="relative rounded-2xl overflow-hidden shadow-md aspect-video order-1 md:order-2 group">
+                <img src="https://images.unsplash.com/photo-1519074069444-1ba4fff66d16?w=800" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                <div class="absolute bottom-3 left-1/2 transform -translate-x-1/2 flex space-x-1.5">
+                    <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-white/50"></div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-white/50"></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <app-navbar></app-navbar>
+
+</div>

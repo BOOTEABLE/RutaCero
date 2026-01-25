@@ -1,0 +1,49 @@
+<div class="relative h-screen w-full flex flex-col items-center overflow-hidden bg-background-light dark:bg-background-dark font-body">
+    
+    <div class="absolute inset-0">
+        <img alt="Fondo" class="w-full h-full object-cover" src="fondo.jpg"/>
+        <div class="absolute inset-0 bg-black/30"></div>
+    </div>
+
+    <div class="relative z-10 flex flex-col items-center justify-start h-full px-8 pt-24 w-full max-w-md">
+        
+        <div class="logo-text text-white text-5xl md:text-6xl mb-12 flex items-baseline tracking-widest">
+            <span>R</span>
+            <span>U</span>
+            <span>T</span>
+            <span class="logo-char-a">A</span>
+            <span class="ml-6">C</span>
+            <span>E</span>
+            <span>R</span>
+            <span>O</span>
+        </div>
+
+        <h1 class="text-white text-lg font-medium mb-6">Iniciar Sesión</h1>
+
+        <form class="w-full space-y-3">
+            <div class="w-full">
+                <input class="w-full bg-white/95 border-none rounded-lg px-4 py-3.5 text-gray-800 placeholder:text-gray-400 focus:ring-2 focus:ring-[#6b8253] text-sm shadow-sm outline-none" placeholder="correoelectrónico@dominio.com" type="email"/>
+            </div>
+            <div class="w-full">
+                <input class="w-full bg-white/95 border-none rounded-lg px-4 py-3.5 text-gray-800 placeholder:text-gray-400 focus:ring-2 focus:ring-[#6b8253] text-sm shadow-sm outline-none" placeholder="contraseña" type="password"/>
+            </div>
+            
+            <div class="pt-2">
+                <button routerLink="/home" class="w-full bg-[#6b8253] hover:bg-[#5a6e45] active:scale-[0.98] transition-all text-white font-medium py-3.5 rounded-lg shadow-lg cursor-pointer" type="button">
+                    Continuar
+                </button>
+            </div>
+        </form>
+
+        <div class="mt-auto pb-12 w-full flex flex-col items-center space-y-4">
+            <a class="text-white/80 text-xs hover:text-white transition-colors cursor-pointer">¿Olvidaste tu contraseña?</a>
+            
+            <div class="flex items-center space-x-2 text-white/80 text-xs">
+                <span>¿No tienes cuenta?</span>
+                <a class="font-bold text-white hover:underline cursor-pointer" routerLink="/sign-in">Regístrate</a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-1 w-32 h-1 bg-white/40 rounded-full left-1/2 -translate-x-1/2"></div>
+    </div>
+</div>

@@ -1,0 +1,25 @@
+<nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-slate-100 px-8 pt-3 pb-8 z-50">
+    <div class="flex justify-between items-center max-w-md mx-auto">
+        
+        <a routerLink="/home" routerLinkActive="text-[#4F7942]" class="flex flex-col items-center gap-0.5 text-slate-400 transition-colors">
+            <span class="material-icons-round text-[28px]">home</span>
+            <div class="w-1 h-1 bg-[#4F7942] rounded-full opacity-0" [class.opacity-100]="true"></div> 
+        </a>
+
+        <a routerLink="/mapa" routerLinkActive="text-[#4F7942]" class="flex flex-col items-center gap-0.5 text-slate-400 transition-colors">
+            <span class="material-icons-round text-[28px]">map</span>
+        </a>
+
+        <a routerLink="/rutas" routerLinkActive="text-[#4F7942]" class="flex flex-col items-center gap-0.5 text-slate-400 transition-colors">
+            <span class="material-icons-round text-[28px]">explore</span>
+        </a>
+
+        <a routerLink="/perfil" class="flex flex-col items-center gap-0.5">
+            <div class="w-7 h-7 rounded-full overflow-hidden border border-slate-300">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-full h-full object-cover">
+            </div>
+        </a>
+    </div>
+    
+    <div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-slate-200 rounded-full"></div>
+</nav>

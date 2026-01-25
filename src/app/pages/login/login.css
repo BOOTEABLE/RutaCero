@@ -1,0 +1,6 @@
+/* src/app/pages/login/login.component.scss */
+.bg-overlay {
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.5) 100%);
+}
+
+/* El resto de estilos ya los maneja Tailwind en el HTML */

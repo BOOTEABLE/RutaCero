@@ -1,0 +1,137 @@
+<div class="min-h-screen bg-white dark:bg-zinc-900 text-slate-900 dark:text-slate-100 font-sans pb-32">
+    
+    <header class="sticky top-0 bg-white/95 dark:bg-zinc-900/95 backdrop-blur-md z-40 border-b border-slate-100 dark:border-zinc-800 px-6 pt-8 pb-4">
+        
+        <div class="flex items-center justify-center mb-4 max-w-5xl mx-auto w-full relative">
+            <div class="flex gap-8">
+                <div class="relative">
+                    <button class="text-[#4F7942] font-bold text-base">Para ti</button>
+                    <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-8 h-1 bg-[#4F7942] rounded-full"></div>
+                </div>
+                
+                <button class="text-slate-400 dark:text-slate-500 font-medium text-base hover:text-slate-600 transition-colors" routerLink="/calendario">
+                    Eventos
+                </button>
+            </div>
+        </div>
+
+        <div class="max-w-5xl mx-auto w-full relative">
+            <span class="material-icons-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+            <input class="w-full bg-zinc-100 dark:bg-zinc-800 border-none rounded-2xl py-3 pl-12 pr-4 text-sm focus:ring-2 focus:ring-[#4F7942]/20 outline-none transition-all" placeholder="Buscar sitios, reseñas..." type="text"/>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto w-full px-6">
+        
+        <section class="mt-6">
+            <div class="mb-4 flex items-center justify-between">
+                <h2 class="text-[#4F7942] font-bold text-lg flex items-center gap-1">
+                    Sitios <span class="material-icons-round text-base">chevron_right</span>
+                </h2>
+            </div>
+            
+            <div class="flex gap-6 overflow-x-auto hide-scrollbar pb-4 md:grid md:grid-cols-8 md:overflow-visible">
+                <div class="flex flex-col items-center gap-2 min-w-[70px] cursor-pointer group">
+                    <div class="w-16 h-16 rounded-full p-0.5 border-2 border-[#4F7942]/20 group-hover:border-[#4F7942] transition-colors">
+                        <img src="iglesia.jpg" class="w-full h-full object-cover rounded-full">
+                    </div>
+                    <span class="text-xs font-medium text-slate-700 dark:text-slate-300">Iglesias</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 min-w-[70px] cursor-pointer group">
+                    <div class="w-16 h-16 rounded-full border-2 border-transparent group-hover:border-slate-200 transition-all">
+                        <img src="parque.jpg" class="w-full h-full object-cover rounded-full">
+                    </div>
+                    <span class="text-xs font-medium text-slate-700 dark:text-slate-300">Parques</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 min-w-[70px] cursor-pointer group">
+                    <div class="w-16 h-16 rounded-full border-2 border-transparent group-hover:border-slate-200 transition-all">
+                        <img src="museo.jpg" class="w-full h-full object-cover rounded-full">
+                    </div>
+                    <span class="text-xs font-medium text-slate-700 dark:text-slate-300">Museos</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 min-w-[70px] cursor-pointer group">
+                    <div class="w-16 h-16 rounded-full border-2 border-transparent group-hover:border-slate-200 transition-all">
+                        <img src="comida.jpg" class="w-full h-full object-cover rounded-full">
+                    </div>
+                    <span class="text-xs font-medium text-slate-700 dark:text-slate-300">Comida</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-6 mb-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <article class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full overflow-hidden bg-gray-200 border border-slate-100 dark:border-zinc-800">
+                                <img src="logo.jpg" alt="Avatar" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold">Ruta Cero <span class="font-normal text-slate-500 dark:text-slate-400">te recomienda visitar!</span></p>
+                                <p class="text-[10px] text-slate-400">Hace 3 minutos</p>
+                            </div>
+                        </div>
+                        <button class="text-slate-400 hover:text-slate-600 transition-colors"><span class="material-icons-round">more_horiz</span></button>
+                    </div>
+                    
+                    <div class="rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-zinc-800 bg-white dark:bg-zinc-900">
+                        <div class="aspect-[4/3] w-full overflow-hidden relative group">
+                            <img src="sanfrancisco.jpg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-medium text-slate-600 dark:text-slate-200 italic">Plaza San Francisco</h3>
+                            <div class="flex items-center gap-6 mt-3">
+                                <button class="flex items-center gap-1.5 text-slate-400 hover:text-red-500 transition-colors group">
+                                    <span class="material-icons-round group-hover:scale-110 transition-transform">favorite_border</span>
+                                    <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">21</span>
+                                </button>
+                                <button class="flex items-center gap-1.5 text-slate-400 hover:text-[#4F7942] transition-colors group">
+                                    <span class="material-icons-round group-hover:scale-110 transition-transform">chat_bubble_outline</span>
+                                    <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">4</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full overflow-hidden bg-gray-200">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold">Daniel <span class="font-normal text-slate-500 dark:text-slate-400">visitó El Teleférico</span></p>
+                                <p class="text-[10px] text-slate-400">Hace 2 horas</p>
+                            </div>
+                        </div>
+                        <button class="text-slate-400 hover:text-slate-600 transition-colors"><span class="material-icons-round">more_horiz</span></button>
+                    </div>
+                    
+                    <div class="rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-zinc-800 bg-white dark:bg-zinc-900">
+                        <div class="aspect-[4/3] w-full overflow-hidden relative group">
+                            <img src="teleferico.jpg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-medium text-slate-600 dark:text-slate-200 italic">El Teleférico</h3>
+                            <div class="flex items-center gap-6 mt-3">
+                                <button class="flex items-center gap-1.5 text-slate-400 hover:text-red-500 transition-colors group">
+                                    <span class="material-icons-round group-hover:scale-110 transition-transform">favorite_border</span>
+                                    <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">15</span>
+                                </button>
+                                <button class="flex items-center gap-1.5 text-slate-400 hover:text-[#4F7942] transition-colors group">
+                                    <span class="material-icons-round group-hover:scale-110 transition-transform">chat_bubble_outline</span>
+                                    <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">10</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <app-navbar></app-navbar>
+
+</div>
