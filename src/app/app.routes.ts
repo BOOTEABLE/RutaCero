@@ -8,6 +8,7 @@ import { Recomendaciones } from './pages/recomendaciones/recomendaciones';
 import { Rutas} from './pages/rutas/rutas';
 import { Perfil } from './pages/perfil/perfil';
 import { Mapa } from './pages/mapa/mapa';
+import { Lugares } from './pages/lugares/lugares';
 export const routes: Routes = [
   { path: '', redirectTo: 'login', pathMatch: 'full' }, // IMPORTANTE: Esto redirige al iniciar
   { path: 'login', component: Login },
@@ -18,5 +19,6 @@ export const routes: Routes = [
   { path: 'recomendaciones', component: Recomendaciones },
   { path: 'rutas', component: Rutas },
   { path: 'perfil', component: Perfil },
-  { path: 'mapa', component: Mapa }
+  { path: 'mapa', component: Mapa },
+  { path: 'lugares', component: Lugares }
 ];
