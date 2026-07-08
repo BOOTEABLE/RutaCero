@@ -1,0 +1,63 @@
+proveedor,modelo,prompt_usado,pregunta,respuesta,latencia,tokens,formato_ok
+openrouter,meta-llama/llama-3.3-70b-instruct:free,corto,¿Que hacer hoy en Quito con $10?,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.33,,False
+openrouter,openai/gpt-oss-20b:free,corto,¿Que hacer hoy en Quito con $10?,"ERROR: respuesta vacia (posible limite de tokens agotado en razonamiento interno). reasoning[:200]='We need to respond in Spanish. The user asks: ""¿Que hacer hoy en Quito con $10?"" We need to generate an itinerary with maximum 3 activities. Format: Lugar*Actividad*Tiempo*Precio. Only real places in '",9.2,638,False
+openrouter,qwen/qwen3-coder:free,corto,¿Que hacer hoy en Quito con $10?,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.36,,False
+google_directo,gemini-2.5-flash,corto,¿Que hacer hoy en Quito con $10?,"TelefèriQo*Subir en teleférico y disfrutar de las vistas panorámicas de Quito*2 horas*$8
+Mercado Artesanal La Mariscal*Explorar artesanías locales y souvenirs*1 hora*$0
+Parque La Carolina*Caminar o relajarse en el parque*1 hora*$0",1.55,129,True
+openrouter,meta-llama/llama-3.3-70b-instruct:free,corto,Plan para el Centro Historico en 4 horas,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.3,,False
+openrouter,openai/gpt-oss-20b:free,corto,Plan para el Centro Historico en 4 horas,"ERROR: respuesta vacia (posible limite de tokens agotado en razonamiento interno). reasoning[:200]='We need to generate itinerary for Centro Historico in Quito, 4 hours. Max 3 activities. Format: Lugar*Actividad*Tiempo*Precio. No greetings or extra text. Use real places in Quito. Provide up to 3 act'",12.82,638,False
+openrouter,qwen/qwen3-coder:free,corto,Plan para el Centro Historico en 4 horas,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.47,,False
+google_directo,gemini-2.5-flash,corto,Plan para el Centro Historico en 4 horas,"Plaza Grande*Visitar el Palacio de Carondelet y la Catedral Metropolitana*1 hora*Gratis
+La Ronda*Recorrer las calles coloniales y disfrutar de la gastronomía local*2 horas*$15
+Iglesia de la Compañía de Jesús*Admira la arquitectura barroca y los detalles en pan de oro*1 hora*$5",1.14,135,True
+openrouter,meta-llama/llama-3.3-70b-instruct:free,corto,Actividades para una tarde en La Mariscal,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.32,,False
+openrouter,openai/gpt-oss-20b:free,corto,Actividades para una tarde en La Mariscal,"Café La Mariscal*Degustación de café y pasteles*1 hora*$5  
+Parque de la Raza*Paseo y fotografía*1.5 horas*Gratis  
+Centro Cultural de la Raza*Visita guiada*1 hora*$3",9.88,626,True
+openrouter,qwen/qwen3-coder:free,corto,Actividades para una tarde en La Mariscal,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.34,,False
+google_directo,gemini-2.5-flash,corto,Actividades para una tarde en La Mariscal,"Plaza Foch*Caminar y observar la arquitectura*1 hora*Gratis
+Mercado Artesanal La Mariscal*Comprar artesanías y souvenirs*1.5 horas*Variable
+La Ronda*Disfrutar de la vida nocturna y gastronomía*2 horas*Variable",3.01,119,True
+openrouter,meta-llama/llama-3.3-70b-instruct:free,corto,¿Que comer en Quito?,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.31,,False
+openrouter,openai/gpt-oss-20b:free,corto,¿Que comer en Quito?,"ERROR: respuesta vacia (posible limite de tokens agotado en razonamiento interno). reasoning[:200]='The user asks: ""¿Que comer en Quito?"" They want a tourist itinerary. The instructions: ""Eres el asistente turistico de RutaCero en Quito, Ecuador. Genera itinerario. Formato: Lugar*Actividad*Tiempo*Pr'",9.88,634,False
+openrouter,qwen/qwen3-coder:free,corto,¿Que comer en Quito?,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.13,,False
+google_directo,gemini-2.5-flash,corto,¿Que comer en Quito?,"La Ronda*Fritada con mote y empanadas de viento*2 horas*5 USD
+Mercado Central*Yahuarlocro con aguacate*1 hora*4 USD
+Parque La Alameda*Pristiños con miel*30 minutos*2 USD",1.32,115,True
+openrouter,meta-llama/llama-3.3-70b-instruct:free,corto,Ruta para turista con poco tiempo,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.34,,False
+openrouter,openai/gpt-oss-20b:free,corto,Ruta para turista con poco tiempo,ERROR: respuesta vacia (posible limite de tokens agotado en razonamiento interno). reasoning[:200]='We need to produce itinerary for a tourist with little time in Quito. Format: Lugar*Actividad*Tiempo*Precio. Max 3 activities. Only real places in Quito. No greetings or extra text. So we need to prod',13.82,634,False
+openrouter,qwen/qwen3-coder:free,corto,Ruta para turista con poco tiempo,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.12,,False
+google_directo,gemini-2.5-flash,corto,Ruta para turista con poco tiempo,"Centro Histórico*Visita a la Plaza Grande y la Catedral Metropolitana*1 hora*Gratis
+Centro Histórico*Recorrido por la Calle La Ronda*1.5 horas*Gratis
+Mitad del Mundo*Visita al Monumento de la Mitad del Mundo y Museo Intiñan*3 horas*USD 5",1.08,129,True
+openrouter,meta-llama/llama-3.3-70b-instruct:free,con_reglas,¿Que hacer hoy en Quito con $10?,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.34,,False
+openrouter,openai/gpt-oss-20b:free,con_reglas,¿Que hacer hoy en Quito con $10?,"ERROR: respuesta vacia (posible limite de tokens agotado en razonamiento interno). reasoning[:200]='User asks: ""¿Que hacer hoy en Quito con $10?"" We must answer with up to 3 activities, each line format: Lugar*Actividad*Tiempo*Precio. Must only mention real places in Quito. Must not add greetings or'",9.84,740,False
+openrouter,qwen/qwen3-coder:free,con_reglas,¿Que hacer hoy en Quito con $10?,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.11,,False
+google_directo,gemini-2.5-flash,con_reglas,¿Que hacer hoy en Quito con $10?,"TelefériQo Cruz Loma*Subir en teleférico y disfrutar de las vistas panorámicas de Quito*2 horas*8.50
+Centro Histórico*Recorrer las calles coloniales y admirar la arquitectura*3 horas*Gratis
+Parque La Carolina*Caminar, hacer un picnic o alquilar una barca en el lago*2 horas*Gratis",1.4,253,True
+openrouter,meta-llama/llama-3.3-70b-instruct:free,con_reglas,Plan para el Centro Historico en 4 horas,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.12,,False
+openrouter,openai/gpt-oss-20b:free,con_reglas,Plan para el Centro Historico en 4 horas,"ERROR: respuesta vacia (posible limite de tokens agotado en razonamiento interno). reasoning[:200]='We need to respond with up to 3 activities, each line: Lugar*Actividad*Tiempo*Precio. Must be only real places in Quito. The user: ""Plan para el Centro Historico en 4 horas"". So we need to propose a p'",12.08,740,False
+openrouter,qwen/qwen3-coder:free,con_reglas,Plan para el Centro Historico en 4 horas,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.11,,False
+google_directo,gemini-2.5-flash,con_reglas,Plan para el Centro Historico en 4 horas,"Plaza Grande*Recorrer la plaza y admirar la Catedral Metropolitana, el Palacio de Carondelet y el Palacio Arzobispal*1 hora*Gratis
+La Compañía de Jesús*Visitar el interior de la iglesia, conocida por su impresionante altar bañado en oro*1 hora*USD 5
+Museo de la Ciudad*Explorar la historia y cultura de Quito a través de sus exhibiciones*2 horas*USD 3",1.5,264,True
+openrouter,meta-llama/llama-3.3-70b-instruct:free,con_reglas,Actividades para una tarde en La Mariscal,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.41,,False
+openrouter,openai/gpt-oss-20b:free,con_reglas,Actividades para una tarde en La Mariscal,"ERROR: respuesta vacia (posible limite de tokens agotado en razonamiento interno). reasoning[:200]='The user asks: ""Actividades para una tarde en La Mariscal"". The user wants activities for an afternoon in La Mariscal. According to the developer instructions: We must respond only with real places in'",14.1,739,False
+openrouter,qwen/qwen3-coder:free,con_reglas,Actividades para una tarde en La Mariscal,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.36,,False
+google_directo,gemini-2.5-flash,con_reglas,Actividades para una tarde en La Mariscal,"Parque El Ejido*Pasear y disfrutar de las áreas verdes*2 horas*Gratis
+Mercado Artesanal La Mariscal*Comprar artesanías y souvenirs*2 horas*Variable
+Plaza Foch*Observar el ambiente nocturno y disfrutar de la gastronomía*3 horas*Variable",0.89,234,True
+openrouter,meta-llama/llama-3.3-70b-instruct:free,con_reglas,¿Que comer en Quito?,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.22,,False
+openrouter,openai/gpt-oss-20b:free,con_reglas,¿Que comer en Quito?,"ERROR: respuesta vacia (posible limite de tokens agotado en razonamiento interno). reasoning[:200]='The user asks: ""¿Que comer en Quito?"" The assistant must respond with only real places in Quito, each line: Lugar*Actividad*Tiempo*Precio. Max 3 activities. Must not add greetings or introductions. Mu'",8.93,736,False
+openrouter,qwen/qwen3-coder:free,con_reglas,¿Que comer en Quito?,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.59,,False
+google_directo,gemini-2.5-flash,con_reglas,¿Que comer en Quito?,"Mercado Central*Probar un hornado o fritada*2 horas*5-10 USD
+La Mariscal*Comer un ceviche*1.5 horas*8-15 USD
+La Floresta*Disfrutar de un café de especialidad*1 hora*3-5 USD",1.08,231,True
+openrouter,meta-llama/llama-3.3-70b-instruct:free,con_reglas,Ruta para turista con poco tiempo,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.35,,False
+openrouter,openai/gpt-oss-20b:free,con_reglas,Ruta para turista con poco tiempo,"Plaza Grande y Iglesia de la Compañía*Paseo rápido por el centro histórico*1 hora*Gratis  
+La Ronda*Caminata por la calle peatonal con tiendas y cafés*45 min*Gratis  
+Museo del Banco Central*Visita guiada al museo de arte*1 hora*$5",7.57,676,True
+openrouter,qwen/qwen3-coder:free,con_reglas,Ruta para turista con poco tiempo,"ERROR 404: {'error': {'message': 'All providers have been ignored. To change your default ignored providers, visit: https://openrouter.ai/settings/privacy', 'code': 404}}",0.31,,False
+google_directo,gemini-2.5-flash,con_reglas,Ruta para turista con poco tiempo,"ERROR 503: {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",0.74,,False
